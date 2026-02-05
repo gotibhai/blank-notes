@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blank Notes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>blank notes</h1>
+      <div class="search-box">
+        <input type="text" id="search" placeholder="Search..." autocomplete="off">
+      </div>
+    </header>
+    
+    <main>
+      <aside class="sidebar">
+        <button id="new-note" class="new-btn">+ New Note</button>
+        <div id="notes-list" class="notes-list"></div>
+      </aside>
+      
+      <section class="editor">
+        <input type="text" id="note-title" placeholder="Title" class="title-input">
+        <textarea id="note-content" placeholder="Start writing..."></textarea>
+        <div id="related-notes" class="related"></div>
+      </section>
+    </main>
+  </div>
+  
+  <div id="search-results" class="search-results hidden"></div>
+  
+  <script src="app.js"></script>
+</body>
+</html>
